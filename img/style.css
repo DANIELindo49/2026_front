@@ -1,0 +1,16 @@
+*{magin:0
+padding:00;
+   }
+   main{
+    background-color: aqua;
+    display: flex;
+
+    width: 100%;
+    height: 70vh;
+   }
+   div{ width: 25%;
+height: 50vh;
+
+background-image: 
+radial-gradient(to top,rgb(255, 217, 0),rgb(255, 2, 2),rgb(2, 224, 253))
+}
